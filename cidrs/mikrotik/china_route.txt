@@ -1199,7 +1199,6 @@
 /ip route add distance=20 dst-address=93.183.14.0/24 gateway=$iknowtheGW comment=China_Route;
 /ip route add distance=20 dst-address=93.183.18.0/24 gateway=$iknowtheGW comment=China_Route;
 /ip route add distance=20 dst-address=94.191.0.0/17 gateway=$iknowtheGW comment=China_Route;
-/ip route add distance=20 dst-address=95.82.8.0/23 gateway=$iknowtheGW comment=China_Route;
 /ip route add distance=20 dst-address=101.0.0.0/22 gateway=$iknowtheGW comment=China_Route;
 /ip route add distance=20 dst-address=101.1.0.0/22 gateway=$iknowtheGW comment=China_Route;
 /ip route add distance=20 dst-address=101.2.172.0/22 gateway=$iknowtheGW comment=China_Route;
@@ -2986,6 +2985,7 @@
 /ip route add distance=20 dst-address=103.220.128.0/20 gateway=$iknowtheGW comment=China_Route;
 /ip route add distance=20 dst-address=103.220.144.0/21 gateway=$iknowtheGW comment=China_Route;
 /ip route add distance=20 dst-address=103.220.152.0/22 gateway=$iknowtheGW comment=China_Route;
+/ip route add distance=20 dst-address=103.220.156.0/23 gateway=$iknowtheGW comment=China_Route;
 /ip route add distance=20 dst-address=103.220.160.0/19 gateway=$iknowtheGW comment=China_Route;
 /ip route add distance=20 dst-address=103.220.192.0/21 gateway=$iknowtheGW comment=China_Route;
 /ip route add distance=20 dst-address=103.220.200.0/22 gateway=$iknowtheGW comment=China_Route;
@@ -4873,7 +4873,6 @@
 /ip route add distance=20 dst-address=175.185.0.0/16 gateway=$iknowtheGW comment=China_Route;
 /ip route add distance=20 dst-address=175.186.0.0/15 gateway=$iknowtheGW comment=China_Route;
 /ip route add distance=20 dst-address=175.188.0.0/14 gateway=$iknowtheGW comment=China_Route;
-/ip route add distance=20 dst-address=178.236.38.0/23 gateway=$iknowtheGW comment=China_Route;
 /ip route add distance=20 dst-address=180.76.0.0/14 gateway=$iknowtheGW comment=China_Route;
 /ip route add distance=20 dst-address=180.84.0.0/15 gateway=$iknowtheGW comment=China_Route;
 /ip route add distance=20 dst-address=180.86.0.0/16 gateway=$iknowtheGW comment=China_Route;
